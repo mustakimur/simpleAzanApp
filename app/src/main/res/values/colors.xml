@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0F6B5B</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#C6F0E4</color>
+    <color name="on_primary_container">#00211A</color>
+    <color name="secondary">#4A635D</color>
+    <color name="surface_bg">#F5F8F6</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="next_prayer_bg">#E6F4F0</color>
+    <color name="warning_bg">#FFF4E5</color>
+    <color name="warning_text">#7A4100</color>
+    <color name="playing_bg">#0F6B5B</color>
+    <color name="text_primary">#161D1B</color>
+    <color name="text_secondary">#5A6662</color>
+    <color name="divider">#E1E8E5</color>
+</resources>

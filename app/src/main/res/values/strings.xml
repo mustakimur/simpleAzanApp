@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Azan</string>
+    <string name="method_label">ISNA (North America)</string>
+    <string name="settings_title">Settings</string>
+    <string name="azan_toggle_title">Enable Azan for Scheduled Prayers</string>
+    <string name="azan_toggle_subtitle">Plays Makkah Azan automatically at each prayer time</string>
+    <string name="test_azan_play">Test Azan Audio</string>
+    <string name="test_azan_stop">Stop Azan Audio</string>
+    <string name="azan_playing_banner">Azan is playing</string>
+    <string name="stop_azan">Stop Azan</string>
+    <string name="next_badge">Next</string>
+    <string name="refresh_location">Refresh location</string>
+    <string name="location_detecting">Detecting device location…</string>
+    <string name="location_permission_needed">Location permission is needed to calculate today\'s prayer times for your area.</string>
+    <string name="location_unavailable">Unable to determine device location. Tap Refresh to try again.</string>
+    <string name="grant_location">Grant Location</string>
+    <string name="notification_permission_needed">Notification permission is needed to display Azan playback controls.</string>
+    <string name="grant_notifications">Allow Notifications</string>
+    <string name="exact_alarm_needed">Exact alarm permission is needed so Azan plays at the exact prayer minute.</string>
+    <string name="grant_exact_alarm">Allow Exact Alarms</string>
+    <string name="battery_optimization_needed">Set battery usage to Unrestricted so Samsung One UI does not delay scheduled Azan alarms.</string>
+    <string name="open_battery_settings">Battery Settings</string>
+    <string name="azan_enabled_status">Azan scheduling is enabled</string>
+    <string name="azan_disabled_status">Azan scheduling is disabled in Settings</string>
+    <string name="notification_channel_name">Azan Playback</string>
+    <string name="notification_channel_desc">Alerts and audio controls when Azan plays at prayer time</string>
+    <string name="notification_playing_title">%1$s Prayer Time</string>
+    <string name="notification_playing_text">Playing Azan</string>
+    <string name="test_prayer_label">Test</string>
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+    <string name="close">Close</string>
+</resources>
